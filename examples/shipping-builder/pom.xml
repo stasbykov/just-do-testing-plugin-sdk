@@ -26,7 +26,7 @@
     <plugin><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin>
     <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
     <plugin>
-      <artifactId>maven-jar-plugin</artifactId><version>3.4.1</version>
+      <artifactId>maven-jar-plugin</artifactId><version>3.5.1</version>
       <configuration><archive><manifestFile>src/main/resources/META-INF/MANIFEST.MF</manifestFile></archive></configuration>
     </plugin>
   </plugins></build>
